@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal interview notes
+docs/ReconX_Plain_English_Guide.docx

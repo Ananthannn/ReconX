@@ -1,0 +1,26 @@
+[project]
+name = "reconx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ananthannn", email = "160157709+Ananthannn@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "crewai>=1.15.50",
+    "pandas>=3.1.2",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+reconx = "reconx:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
