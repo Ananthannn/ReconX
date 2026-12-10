@@ -1,0 +1,4 @@
+streamlit>=1.68.0
+pandas>=3.1.2
+crewai>=1.15.50
+pytest>=9.2.0

@@ -224,3 +224,17 @@ __marimo__/
 
 # Personal interview notes
 docs/ReconX_Plain_English_Guide.docx
+
+# SQLite history
+database/reconx.db
+
+# Downloaded real-world datasets (large, not ours to redistribute)
+data/*_structured.csv
+data/*.log
+
+# Local database and Office files
+*.db
+*.docx
+
+# Claude Code local files
+.claude/

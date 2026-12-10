@@ -1,0 +1,364 @@
+timestamp,username,source_ip,device,resource,level,message
+2025-03-10 08:14:02,alice,10.0.0.11,web01,/profile,INFO,page rendered for alice
+2025-03-10 08:51:46,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 08:52:36,alice,10.0.0.11,web01,/home,INFO,page rendered for alice
+2025-03-10 09:00:36,carol,10.0.0.13,app01,/api/items,INFO,request handled for carol
+2025-03-10 09:09:06,ops,10.0.0.20,app01,/api/orders,INFO,query executed for ops
+2025-03-10 09:14:06,ops,10.0.0.20,app01,/api/items,INFO,cache refreshed for ops
+2025-03-10 09:32:26,bob,10.0.0.12,web01,/api/items,INFO,query executed for bob
+2025-03-10 09:33:47,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 09:35:45,alice,10.0.0.11,web01,/home,INFO,request handled for alice
+2025-03-10 09:36:19,bob,10.0.0.12,web01,/profile,INFO,cache refreshed for bob
+2025-03-10 09:46:10,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 09:48:35,bob,10.0.0.12,web01,/profile,INFO,query executed for bob
+2025-03-10 09:53:42,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 09:58:24,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:05:11,carol,10.0.0.13,app01,/api/items,INFO,page rendered for carol
+2025-03-10 10:08:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:27:50,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:27:55,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:28:25,bob,10.0.0.12,web01,/profile,INFO,query executed for bob
+2025-03-10 10:37:57,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:39:52,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 10:44:54,carol,10.0.0.13,app01,/profile,INFO,request handled for carol
+2025-03-10 10:52:27,carol,10.0.0.13,app01,/profile,INFO,query executed for carol
+2025-03-10 10:59:31,bob,10.0.0.12,web01,/reports,INFO,request handled for bob
+2025-03-10 11:00:31,carol,10.0.0.13,app01,/profile,INFO,page rendered for carol
+2025-03-10 11:01:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 11:18:32,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 11:21:13,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 11:25:25,bob,10.0.0.12,web01,/reports,INFO,request handled for bob
+2025-03-10 11:30:56,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 11:33:23,ops,10.0.0.20,app01,/api/items,INFO,request handled for ops
+2025-03-10 11:34:34,ops,10.0.0.20,app01,/profile,INFO,query executed for ops
+2025-03-10 11:39:51,ops,10.0.0.20,app01,/api/items,INFO,page rendered for ops
+2025-03-10 11:52:55,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 12:15:50,alice,10.0.0.11,web01,/api/items,INFO,page rendered for alice
+2025-03-10 12:18:00,carol,10.0.0.13,app01,/api/items,INFO,cache refreshed for carol
+2025-03-10 12:26:09,alice,10.0.0.11,web01,/profile,INFO,request handled for alice
+2025-03-10 12:30:16,ops,10.0.0.20,app01,/api/items,INFO,query executed for ops
+2025-03-10 12:30:44,bob,10.0.0.12,web01,/home,INFO,request handled for bob
+2025-03-10 12:41:36,bob,10.0.0.12,web01,/reports,INFO,query executed for bob
+2025-03-10 13:05:51,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 13:09:25,alice,10.0.0.11,web01,/home,INFO,request handled for alice
+2025-03-10 13:09:35,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 13:29:37,alice,10.0.0.11,web01,/reports,INFO,query executed for alice
+2025-03-10 13:39:01,carol,10.0.0.13,app01,/home,INFO,page rendered for carol
+2025-03-10 13:44:22,bob,10.0.0.12,web01,/profile,INFO,cache refreshed for bob
+2025-03-10 13:46:28,bob,10.0.0.12,web01,/api/orders,INFO,request handled for bob
+2025-03-10 13:51:41,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 14:03:12,carol,10.0.0.13,app01,/home,INFO,page rendered for carol
+2025-03-10 14:04:15,alice,10.0.0.11,web01,/home,INFO,cache refreshed for alice
+2025-03-10 14:22:43,carol,10.0.0.13,app01,/reports,INFO,page rendered for carol
+2025-03-10 14:25:25,carol,10.0.0.13,app01,/home,INFO,cache refreshed for carol
+2025-03-10 14:29:25,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 14:47:51,ops,10.0.0.20,app01,/api/items,INFO,page rendered for ops
+2025-03-10 14:56:42,bob,10.0.0.12,web01,/api/orders,INFO,request handled for bob
+2025-03-10 15:03:13,bob,10.0.0.12,web01,/api/orders,INFO,page rendered for bob
+2025-03-10 15:10:07,carol,10.0.0.13,app01,/api/orders,INFO,request handled for carol
+2025-03-10 15:22:10,bob,10.0.0.12,web01,/profile,INFO,request handled for bob
+2025-03-10 15:29:30,ops,10.0.0.20,app01,/reports,INFO,query executed for ops
+2025-03-10 15:39:57,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 15:51:41,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 15:51:59,ops,10.0.0.20,app01,/api/orders,INFO,query executed for ops
+2025-03-10 15:53:44,ops,10.0.0.20,app01,/api/items,INFO,request handled for ops
+2025-03-10 15:57:55,carol,10.0.0.13,app01,/profile,INFO,cache refreshed for carol
+2025-03-10 15:58:41,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 16:06:23,alice,10.0.0.11,web01,/profile,INFO,request handled for alice
+2025-03-10 16:08:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 16:13:02,alice,10.0.0.11,web01,/home,INFO,cache refreshed for alice
+2025-03-10 16:19:41,ops,10.0.0.20,app01,/home,INFO,query executed for ops
+2025-03-10 16:23:39,carol,10.0.0.13,app01,/profile,INFO,query executed for carol
+2025-03-10 16:23:58,ops,10.0.0.20,app01,/api/items,INFO,query executed for ops
+2025-03-10 16:31:22,ops,10.0.0.20,app01,/home,INFO,request handled for ops
+2025-03-10 17:03:36,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-10 17:13:31,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-10 17:19:35,alice,10.0.0.11,web01,/api/items,INFO,request handled for alice
+2025-03-10 17:23:30,ops,10.0.0.20,app01,/home,INFO,request handled for ops
+2025-03-10 17:24:09,carol,10.0.0.13,app01,/api/orders,INFO,query executed for carol
+2025-03-10 17:30:42,system,10.0.0.30,db01,,INFO,query executed
+2025-03-10 17:36:40,alice,10.0.0.11,web01,/api/items,INFO,query executed for alice
+2025-03-10 17:51:29,bob,10.0.0.12,web01,/home,INFO,request handled for bob
+2025-03-10 17:53:00,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 08:01:46,carol,10.0.0.13,app01,/profile,INFO,page rendered for carol
+2025-03-11 08:08:40,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 08:16:23,ops,10.0.0.20,app01,/api/orders,INFO,query executed for ops
+2025-03-11 08:21:35,bob,10.0.0.12,web01,/reports,INFO,cache refreshed for bob
+2025-03-11 08:21:35,carol,10.0.0.13,app01,/reports,INFO,query executed for carol
+2025-03-11 08:24:21,bob,10.0.0.12,web01,/profile,INFO,query executed for bob
+2025-03-11 08:29:51,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 08:40:34,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 08:52:43,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 08:52:53,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 09:10:16,carol,10.0.0.13,app01,/home,INFO,page rendered for carol
+2025-03-11 09:16:17,bob,10.0.0.12,web01,/home,INFO,page rendered for bob
+2025-03-11 09:16:55,carol,10.0.0.13,app01,/home,INFO,cache refreshed for carol
+2025-03-11 09:30:17,ops,10.0.0.20,app01,/profile,INFO,page rendered for ops
+2025-03-11 09:40:47,ops,10.0.0.20,app01,/api/orders,INFO,cache refreshed for ops
+2025-03-11 09:42:15,bob,10.0.0.12,web01,/reports,INFO,request handled for bob
+2025-03-11 09:42:33,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 09:47:47,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 09:47:59,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 09:51:16,carol,10.0.0.13,app01,/home,INFO,page rendered for carol
+2025-03-11 09:54:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 09:56:35,alice,10.0.0.11,web01,/home,INFO,page rendered for alice
+2025-03-11 10:00:00,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:00:20,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:00:40,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:01:00,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:01:20,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:01:40,bob,10.0.0.12,auth01,/login,ERROR,login failed for bob
+2025-03-11 10:02:30,bob,10.0.0.12,auth01,/login,INFO,login ok for bob
+2025-03-11 10:03:05,ops,10.0.0.20,app01,/reports,INFO,query executed for ops
+2025-03-11 10:11:09,alice,10.0.0.11,web01,/reports,INFO,request handled for alice
+2025-03-11 10:18:46,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 10:42:53,bob,10.0.0.12,web01,/api/items,INFO,page rendered for bob
+2025-03-11 11:02:56,ops,10.0.0.20,app01,/api/orders,INFO,page rendered for ops
+2025-03-11 11:05:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 11:17:02,alice,10.0.0.11,web01,/home,INFO,cache refreshed for alice
+2025-03-11 11:22:20,bob,10.0.0.12,web01,/home,INFO,query executed for bob
+2025-03-11 11:31:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 11:32:49,ops,10.0.0.20,app01,/home,INFO,request handled for ops
+2025-03-11 11:42:19,bob,10.0.0.12,web01,/home,INFO,page rendered for bob
+2025-03-11 11:46:48,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 11:47:06,bob,10.0.0.12,web01,/reports,INFO,cache refreshed for bob
+2025-03-11 11:48:37,alice,10.0.0.11,web01,/api/orders,INFO,query executed for alice
+2025-03-11 11:59:19,carol,10.0.0.13,app01,/api/orders,INFO,page rendered for carol
+2025-03-11 12:28:32,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-11 12:28:32,carol,10.0.0.13,app01,/api/items,INFO,query executed for carol
+2025-03-11 12:40:14,ops,10.0.0.20,app01,/home,INFO,page rendered for ops
+2025-03-11 12:48:08,bob,10.0.0.12,web01,/reports,INFO,query executed for bob
+2025-03-11 12:52:05,ops,10.0.0.20,app01,/api/items,INFO,cache refreshed for ops
+2025-03-11 13:03:53,ops,10.0.0.20,app01,/api/items,INFO,request handled for ops
+2025-03-11 13:05:17,carol,10.0.0.13,app01,/home,INFO,page rendered for carol
+2025-03-11 13:06:24,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 13:09:16,bob,10.0.0.12,web01,/api/items,INFO,cache refreshed for bob
+2025-03-11 13:11:00,ops,10.0.0.20,app01,/api/orders,INFO,cache refreshed for ops
+2025-03-11 13:12:53,ops,10.0.0.20,app01,/api/items,INFO,cache refreshed for ops
+2025-03-11 13:39:32,alice,10.0.0.11,web01,/profile,INFO,page rendered for alice
+2025-03-11 13:46:31,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 13:51:01,carol,10.0.0.13,app01,/api/orders,INFO,request handled for carol
+2025-03-11 13:57:29,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-11 14:00:00,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:00,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:02,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:02,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:03,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:03,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:04,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:04,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:05,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:05,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:06,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:06,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:07,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:07,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:08,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:08,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:09,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:09,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:10,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:10,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:11,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:11,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:12,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:12,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:13,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:13,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:14,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:14,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:15,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:15,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:17,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:17,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:18,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:18,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:19,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:19,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:20,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:21,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:22,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:23,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:24,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:25,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:26,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:27,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:28,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:29,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:30,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:31,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:32,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:33,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:34,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:35,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:36,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:37,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:38,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:39,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:40,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:41,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:42,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:43,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:44,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:45,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:46,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:47,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:48,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:49,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:50,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:51,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:52,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:53,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:54,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:55,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:56,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:57,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:58,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:00:59,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 14:07:25,bob,10.0.0.12,web01,/reports,INFO,query executed for bob
+2025-03-11 14:09:34,bob,10.0.0.12,web01,/profile,INFO,cache refreshed for bob
+2025-03-11 14:32:25,bob,10.0.0.12,web01,/api/orders,INFO,cache refreshed for bob
+2025-03-11 14:42:31,carol,10.0.0.13,app01,/profile,INFO,cache refreshed for carol
+2025-03-11 14:57:04,carol,10.0.0.13,app01,/api/orders,INFO,request handled for carol
+2025-03-11 15:00:00,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:09,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:18,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:27,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:36,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:45,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:00:54,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:03,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:12,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:21,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:30,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:39,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:48,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:01:57,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:06,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:15,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:24,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:33,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:42,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:02:51,ops,10.0.0.20,app01,/api/export,INFO,request handled for ops
+2025-03-11 15:11:10,ops,10.0.0.20,app01,/api/orders,INFO,cache refreshed for ops
+2025-03-11 15:16:51,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 15:35:03,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 15:49:11,alice,10.0.0.11,web01,/profile,INFO,request handled for alice
+2025-03-11 16:00:00,system,10.0.0.31,payments01,,INFO,service payments started
+2025-03-11 16:00:20,system,10.0.0.31,payments01,,ERROR,service payments crashed (segfault)
+2025-03-11 16:00:40,system,10.0.0.31,payments01,,INFO,service payments started
+2025-03-11 16:01:00,system,10.0.0.31,payments01,,ERROR,service payments crashed (segfault)
+2025-03-11 16:01:20,system,10.0.0.31,payments01,,INFO,service payments started
+2025-03-11 16:01:40,system,10.0.0.31,payments01,,ERROR,service payments crashed (segfault)
+2025-03-11 16:01:48,alice,10.0.0.11,web01,/home,INFO,cache refreshed for alice
+2025-03-11 16:03:20,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-11 16:04:07,bob,10.0.0.12,web01,/api/items,INFO,request handled for bob
+2025-03-11 16:08:34,alice,10.0.0.11,web01,/api/items,INFO,request handled for alice
+2025-03-11 16:08:58,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 16:15:44,alice,10.0.0.11,web01,/profile,INFO,query executed for alice
+2025-03-11 16:19:44,carol,10.0.0.13,app01,/api/items,INFO,page rendered for carol
+2025-03-11 16:26:53,alice,10.0.0.11,web01,/api/items,INFO,request handled for alice
+2025-03-11 16:30:15,carol,10.0.0.13,app01,/reports,INFO,request handled for carol
+2025-03-11 16:40:27,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 16:48:32,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 16:57:12,alice,10.0.0.11,web01,/reports,INFO,page rendered for alice
+2025-03-11 16:57:34,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 17:02:25,ops,10.0.0.20,app01,/home,INFO,query executed for ops
+2025-03-11 17:08:02,carol,10.0.0.13,app01,/profile,INFO,page rendered for carol
+2025-03-11 17:15:44,ops,10.0.0.20,app01,/api/orders,INFO,request handled for ops
+2025-03-11 17:24:48,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 17:41:09,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 17:51:57,system,10.0.0.30,db01,,INFO,query executed
+2025-03-11 17:53:52,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 03:12:00,alice,10.0.0.11,web01,/admin,INFO,page rendered for alice
+2025-03-12 08:08:02,ops,10.0.0.20,app01,/reports,INFO,cache refreshed for ops
+2025-03-12 08:11:25,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 08:31:17,alice,10.0.0.11,web01,/home,INFO,page rendered for alice
+2025-03-12 08:34:19,ops,10.0.0.20,app01,/reports,INFO,query executed for ops
+2025-03-12 08:38:09,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 08:38:09,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 08:44:21,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 08:47:55,carol,10.0.0.13,app01,/reports,INFO,cache refreshed for carol
+2025-03-12 08:57:47,bob,10.0.0.12,web01,/api/orders,INFO,query executed for bob
+2025-03-12 08:58:59,carol,10.0.0.13,app01,/profile,INFO,page rendered for carol
+2025-03-12 09:03:59,bob,10.0.0.12,web01,/reports,INFO,cache refreshed for bob
+2025-03-12 09:06:04,ops,10.0.0.20,app01,/api/orders,INFO,page rendered for ops
+2025-03-12 09:10:41,carol,10.0.0.13,app01,/api/items,INFO,request handled for carol
+2025-03-12 09:14:09,ops,10.0.0.20,app01,/api/items,INFO,request handled for ops
+2025-03-12 09:17:57,ops,10.0.0.20,app01,/api/items,INFO,cache refreshed for ops
+2025-03-12 09:45:23,alice,10.0.0.11,web01,/api/items,INFO,cache refreshed for alice
+2025-03-12 09:53:21,bob,10.0.0.12,web01,/home,INFO,query executed for bob
+2025-03-12 09:59:10,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 10:14:36,ops,10.0.0.20,app01,/home,INFO,query executed for ops
+2025-03-12 10:21:35,carol,10.0.0.13,app01,/home,INFO,query executed for carol
+2025-03-12 10:26:22,bob,10.0.0.12,web01,/reports,INFO,query executed for bob
+2025-03-12 10:30:26,carol,10.0.0.13,app01,/api/orders,INFO,query executed for carol
+2025-03-12 10:35:12,carol,10.0.0.13,app01,/api/items,INFO,request handled for carol
+2025-03-12 10:40:16,ops,10.0.0.20,app01,/profile,INFO,cache refreshed for ops
+2025-03-12 11:00:00,dave,10.0.0.15,web01,/admin,WARN,access denied for dave
+2025-03-12 11:01:30,dave,10.0.0.15,web01,,INFO,sudo: dave added to group admin
+2025-03-12 11:03:00,dave,10.0.0.15,web01,/admin,INFO,login ok for dave
+2025-03-12 11:14:29,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 11:14:47,alice,10.0.0.11,web01,/reports,INFO,cache refreshed for alice
+2025-03-12 11:16:48,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 11:17:27,bob,10.0.0.12,web01,/profile,INFO,query executed for bob
+2025-03-12 11:19:30,carol,10.0.0.13,app01,/profile,INFO,cache refreshed for carol
+2025-03-12 11:23:16,carol,10.0.0.13,app01,/profile,INFO,page rendered for carol
+2025-03-12 11:31:26,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 11:31:56,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 11:32:57,carol,10.0.0.13,app01,/reports,INFO,page rendered for carol
+2025-03-12 11:42:27,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 11:49:23,bob,10.0.0.12,web01,/reports,INFO,request handled for bob
+2025-03-12 12:03:01,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 12:05:59,alice,10.0.0.11,web01,/reports,INFO,request handled for alice
+2025-03-12 12:06:03,bob,10.0.0.12,web01,/api/orders,INFO,page rendered for bob
+2025-03-12 12:06:39,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 12:16:47,carol,10.0.0.13,app01,/api/orders,INFO,cache refreshed for carol
+2025-03-12 12:21:48,carol,10.0.0.13,app01,/home,INFO,cache refreshed for carol
+2025-03-12 12:24:13,alice,10.0.0.11,web01,/api/items,INFO,request handled for alice
+2025-03-12 12:29:04,alice,10.0.0.11,web01,/profile,INFO,cache refreshed for alice
+2025-03-12 12:36:23,carol,10.0.0.13,app01,/api/items,INFO,page rendered for carol
+2025-03-12 12:47:54,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 13:00:00,carol,203.0.113.77,kiosk-9,/reports,INFO,request handled for carol
+2025-03-12 13:00:30,carol,203.0.113.77,kiosk-9,/reports,INFO,request handled for carol
+2025-03-12 13:01:00,carol,203.0.113.77,kiosk-9,/reports,INFO,request handled for carol
+2025-03-12 13:04:25,bob,10.0.0.12,web01,/reports,INFO,request handled for bob
+2025-03-12 13:08:38,alice,10.0.0.11,web01,/profile,INFO,query executed for alice
+2025-03-12 13:14:31,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 13:41:53,ops,10.0.0.20,app01,/api/items,INFO,cache refreshed for ops
+2025-03-12 13:46:07,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 13:53:25,bob,10.0.0.12,web01,/home,INFO,page rendered for bob
+2025-03-12 13:59:27,bob,10.0.0.12,web01,/api/orders,INFO,request handled for bob
+2025-03-12 14:03:13,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:03:45,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:04:30,alice,10.0.0.11,web01,/api/orders,INFO,request handled for alice
+2025-03-12 14:05:16,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:12:00,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:16:14,ops,10.0.0.20,app01,/profile,INFO,request handled for ops
+2025-03-12 14:23:43,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:41:28,ops,10.0.0.20,app01,/reports,INFO,query executed for ops
+2025-03-12 14:45:41,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 14:47:33,carol,10.0.0.13,app01,/api/items,INFO,cache refreshed for carol
+2025-03-12 14:58:56,bob,10.0.0.12,web01,/profile,INFO,page rendered for bob
+2025-03-12 15:05:35,ops,10.0.0.20,app01,/home,INFO,request handled for ops
+2025-03-12 15:12:19,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 15:18:45,alice,10.0.0.11,web01,/profile,INFO,query executed for alice
+2025-03-12 15:25:01,bob,10.0.0.12,web01,/api/items,INFO,request handled for bob
+2025-03-12 15:29:29,alice,10.0.0.11,web01,/home,INFO,page rendered for alice
+2025-03-12 15:39:11,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 15:43:28,bob,10.0.0.12,web01,/reports,INFO,query executed for bob
+2025-03-12 15:57:45,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 15:58:21,carol,10.0.0.13,app01,/reports,INFO,cache refreshed for carol
+2025-03-12 16:04:13,system,10.0.0.30,db01,,INFO,query executed
+2025-03-12 16:15:35,ops,10.0.0.20,app01,/api/items,INFO,request handled for ops
+2025-03-12 16:54:29,ops,10.0.0.20,app01,/reports,INFO,page rendered for ops
+2025-03-12 17:05:09,alice,10.0.0.11,web01,/profile,INFO,query executed for alice
+2025-03-12 17:09:21,alice,10.0.0.11,web01,/api/orders,INFO,query executed for alice
+2025-03-12 17:31:00,ops,10.0.0.20,app01,/home,INFO,cache refreshed for ops
+2025-03-12 17:36:08,alice,10.0.0.11,web01,/home,INFO,cache refreshed for alice
+2025-03-12 17:40:41,alice,10.0.0.11,web01,/api/items,INFO,request handled for alice
+2025-03-12 17:48:08,bob,10.0.0.12,web01,/api/orders,INFO,cache refreshed for bob
