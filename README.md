@@ -26,6 +26,42 @@ Python rules detect suspicious activity in any log file (CSV, JSON or plain-text
 7. **Analyst crew (AI).** Threat Investigator, Risk Analyst and Security Advisor run in sequence on the most severe incidents (trimmed to fit a small model) plus the dataset description from crew 1.
 8. The investigation is saved to `database/reconx.db` and shown in the history tab.
 
+## Screenshots
+
+All screenshots below are from a real run on the 2,000-line `Linux_2k.log` (SSH/PAM authentication log) with `gemma4:e2b`.
+
+**1. Drag and drop any log file, then click Analyze Logs**
+
+![Upload](docs/screenshots/01-upload.png)
+
+**2. Crew 1 and the analyst crew run (a few minutes on a small local model)**
+
+![Analyzing](docs/screenshots/02-analyzing.png)
+
+**3. Cleaned original data is downloadable; the analyst-ready table is the reshaped version.** The blue note shows Python overriding the AI's column choices because they gave fewer usable events.
+
+![Cleaned and reshaped](docs/screenshots/03-cleaned-and-reshaped.png)
+
+**4. Python rules found 104 alerts, grouped into 64 incidents**
+
+![Incidents](docs/screenshots/04-incidents.png)
+
+**5. Each incident expands to its alerts and the exact evidence rows**
+
+![Incident evidence](docs/screenshots/05-incident-evidence.png)
+
+**6. AI-generated investigation (labelled as AI, to be verified against the evidence)**
+
+![AI results](docs/screenshots/06-ai-results.png)
+
+**7. Every run is saved to SQLite and can be reopened**
+
+![History](docs/screenshots/07-history.png)
+
+**8. Dashboard totals**
+
+![Dashboard](docs/screenshots/08-dashboard.png)
+
 ## Project layout
 
 ```
@@ -38,6 +74,7 @@ agents/                     data_preprocessor, threat_investigator, risk_analyst
                             (each with its Pydantic output model)
 database/reconx.db          SQLite history (created on first run, not committed)
 tests/                      pytest suite (no Ollama needed)
+docs/screenshots/           images used in this README
 tests/workflow/             trace_workflow.py: prints each step's input and output for any log file
 ```
 
